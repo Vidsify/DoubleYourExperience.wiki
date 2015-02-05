@@ -4,7 +4,7 @@ Here you will fine all the information about plugin, updates and support. These 
 
 #Documentation
 
-+ Features
++ [Features](https://github.com/Vidsify/DoubleYourExperience/wiki/Features)
 + Installation Guide
     + Plugin Configuration
     + Setting up permissions
