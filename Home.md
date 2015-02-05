@@ -5,8 +5,9 @@ Here you will fine all the information about plugin, updates and support. These 
 #Documentation
 
 + Features
-+ Plugin Configuration
-+ Setting up permissions
++ Installation Guide
+    + Plugin Configuration
+    + Setting up permissions
 + Commands
 + Troubleshooting and FAQ
 + Source Code
