@@ -5,9 +5,9 @@ Here you will fine all the information about plugin, updates and support. These 
 #Documentation
 
 + [Features](https://github.com/Vidsify/DoubleYourExperience/wiki/Features)
-+ Installation Guide
-    + Plugin Configuration
-    + Setting up permissions
-+ Commands
++ [Installation Guide](https://github.com/Vidsify/DoubleYourExperience/wiki/Installation)
+    + [Plugin Configuration](https://github.com/Vidsify/DoubleYourExperience/wiki/Config.yml)
+    + [Setting up permissions](https://github.com/Vidsify/DoubleYourExperience/wiki/Permissions)
++ [Commands](https://github.com/Vidsify/DoubleYourExperience/wiki/Commands)
 + Troubleshooting and FAQ
 + Source Code
